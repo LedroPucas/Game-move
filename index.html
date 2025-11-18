@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Runner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <canvas id="game" width="800" height="300"></canvas>
+    <div id="overlay" class="overlay hidden">
+      <div class="message">
+        <div id="title">Game Over</div>
+        <div id="subtitle">Pressione Espaço para reiniciar</div>
+      </div>
+    </div>
+    <button id="connect-arduino">Conectar Arduino</button>
+  </div>
+  <script src="script.js" defer></script>
+  <script src="arduino.js" defer></script>
+</body>
+</html>
